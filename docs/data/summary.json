@@ -1,6 +1,6 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2026-11-28T08:28:37.317292Z",
+  "generated_at": "2026-11-28T17:07:51.634730Z",
   "probe_version": 2,
   "statistics_note": "Availability statistics use version 2 probes only.",
   "provider": {
@@ -9,7 +9,7 @@
     "url": "https://api.gonkarouter.io/v1/chat/completions"
   },
   "current": {
-    "ts": "2026-11-28T08:28:35.001339Z",
+    "ts": "2026-11-28T17:07:31.084219Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -25,28 +25,28 @@
     "error_message": null,
     "curl_exit": 0,
     "fallback": null,
-    "request_id": "cbe9583ba16ffecb2b965acb6ff51c26",
-    "completion_id": "devshard-189386-1352",
-    "completion_created": 1795854515,
-    "system_fingerprint": "vllm-0.30.0-tp2-41d2c8b5",
-    "latency_ms": 2198,
-    "dns_ms": 28,
-    "connect_ms": 37,
-    "tls_ms": 54,
-    "ttfb_ms": 2198,
-    "prompt_tokens": 31,
-    "completion_tokens": 97,
-    "reasoning_tokens": 82,
-    "total_tokens": 128,
-    "cost_usd": 2.944e-07,
+    "request_id": "ab842ee0753f923934f7be57214ce952",
+    "completion_id": "devshard-189695-3147",
+    "completion_created": 1795885651,
+    "system_fingerprint": "vllm-0.33.0-pp4-cb251768",
+    "latency_ms": 20522,
+    "dns_ms": 19,
+    "connect_ms": 24,
+    "tls_ms": 38,
+    "ttfb_ms": 20522,
+    "prompt_tokens": 32,
+    "completion_tokens": 153,
+    "reasoning_tokens": 137,
+    "total_tokens": 185,
+    "cost_usd": 4.255e-07,
     "retry_after": null,
     "rate_limit_limit": 200,
     "rate_limit_remaining": 199,
     "rate_limit_reset": "60s"
   },
   "last_24h": {
-    "checks": 3,
-    "successful_checks": 3,
+    "checks": 4,
+    "successful_checks": 4,
     "success_pct": 100.0,
     "failure_checks": 0,
     "rate_limited_checks": 0,
@@ -55,37 +55,35 @@
     "timeout_pct": 0.0,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "up": 3
+      "up": 4
     },
     "error_counts": {},
-    "p50_latency_ms": 4970,
-    "p95_latency_ms": 10635,
-    "p99_latency_ms": 10635,
-    "p50_ttfb_ms": 4970,
-    "p95_ttfb_ms": 10635,
-    "prompt_tokens": 92,
-    "completion_tokens": 320,
-    "reasoning_tokens": 276,
-    "total_tokens": 412,
-    "cost_usd": 9.475999999999999e-07
+    "p50_latency_ms": 10635,
+    "p95_latency_ms": 20522,
+    "p99_latency_ms": 20522,
+    "p50_ttfb_ms": 10635,
+    "p95_ttfb_ms": 20522,
+    "prompt_tokens": 124,
+    "completion_tokens": 473,
+    "reasoning_tokens": 413,
+    "total_tokens": 597,
+    "cost_usd": 1.3731e-06
   },
   "last_7d": {
     "checks": 22,
-    "successful_checks": 20,
-    "success_pct": 90.909,
-    "failure_checks": 2,
+    "successful_checks": 21,
+    "success_pct": 95.455,
+    "failure_checks": 1,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
     "timeout_checks": 1,
     "timeout_pct": 4.545,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "down": 1,
-      "up": 20,
+      "up": 21,
       "timeout": 1
     },
     "error_counts": {
-      "service_unavailable": 1,
       "curl_timeout": 1
     },
     "p50_latency_ms": 5461,
@@ -93,26 +91,26 @@
     "p99_latency_ms": 26111,
     "p50_ttfb_ms": 5461,
     "p95_ttfb_ms": 25154,
-    "prompt_tokens": 606,
-    "completion_tokens": 2374,
-    "reasoning_tokens": 2088,
-    "total_tokens": 2980,
-    "cost_usd": 6.854e-06
+    "prompt_tokens": 638,
+    "completion_tokens": 2527,
+    "reasoning_tokens": 2225,
+    "total_tokens": 3165,
+    "cost_usd": 7.2794999999999995e-06
   },
   "all_time": {
-    "checks": 1305,
-    "successful_checks": 1045,
-    "success_pct": 80.077,
+    "checks": 1306,
+    "successful_checks": 1046,
+    "success_pct": 80.092,
     "failure_checks": 260,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
     "timeout_checks": 34,
-    "timeout_pct": 2.605,
+    "timeout_pct": 2.603,
     "upstream_saturated_checks": 144,
     "status_counts": {
       "down": 189,
       "timeout": 34,
-      "up": 1045,
+      "up": 1046,
       "invalid_response": 20,
       "auth_error": 15,
       "degraded": 2
@@ -126,15 +124,15 @@
       "insufficient_balance": 15
     },
     "p50_latency_ms": 5704,
-    "p95_latency_ms": 15973,
+    "p95_latency_ms": 16507,
     "p99_latency_ms": 26111,
     "p50_ttfb_ms": 5704,
-    "p95_ttfb_ms": 15972,
-    "prompt_tokens": 32446,
-    "completion_tokens": 138239,
-    "reasoning_tokens": 31511,
-    "total_tokens": 170685,
-    "cost_usd": 0.0003925755
+    "p95_ttfb_ms": 16507,
+    "prompt_tokens": 32478,
+    "completion_tokens": 138392,
+    "reasoning_tokens": 31648,
+    "total_tokens": 170870,
+    "cost_usd": 0.000393001
   },
   "legacy_checks": 103,
   "pricing": {
@@ -150,9 +148,9 @@
     }
   },
   "monitoring_cost": {
-    "last_24h_usd": 9.475999999999999e-07,
-    "projected_30d_usd": 2.8428e-05,
-    "last_24h_tokens": 412,
-    "projected_30d_tokens": 12360
+    "last_24h_usd": 1.3731e-06,
+    "projected_30d_usd": 4.1193000000000004e-05,
+    "last_24h_tokens": 597,
+    "projected_30d_tokens": 17910
   }
 }
