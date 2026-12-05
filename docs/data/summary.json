@@ -1,6 +1,6 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2026-12-04T17:51:11.014900Z",
+  "generated_at": "2026-12-05T00:16:12.546398Z",
   "probe_version": 2,
   "statistics_note": "Availability statistics use version 2 probes only.",
   "provider": {
@@ -9,7 +9,7 @@
     "url": "https://api.gonkarouter.io/v1/chat/completions"
   },
   "current": {
-    "ts": "2026-12-04T17:50:40.986008Z",
+    "ts": "2026-12-05T00:15:42.511269Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -29,10 +29,10 @@
     "completion_id": null,
     "completion_created": null,
     "system_fingerprint": null,
-    "latency_ms": 30002,
-    "dns_ms": 139,
-    "connect_ms": 160,
-    "tls_ms": 178,
+    "latency_ms": 30003,
+    "dns_ms": 15,
+    "connect_ms": 34,
+    "tls_ms": 59,
     "ttfb_ms": 0,
     "prompt_tokens": null,
     "completion_tokens": null,
@@ -45,22 +45,22 @@
     "rate_limit_reset": null
   },
   "last_24h": {
-    "checks": 2,
+    "checks": 3,
     "successful_checks": 0,
     "success_pct": 0.0,
-    "failure_checks": 2,
+    "failure_checks": 3,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 1,
-    "timeout_pct": 50.0,
+    "timeout_checks": 2,
+    "timeout_pct": 66.667,
     "upstream_saturated_checks": 0,
     "status_counts": {
       "down": 1,
-      "timeout": 1
+      "timeout": 2
     },
     "error_counts": {
       "service_unavailable": 1,
-      "curl_timeout": 1
+      "curl_timeout": 2
     },
     "p50_latency_ms": null,
     "p95_latency_ms": null,
@@ -74,25 +74,25 @@
     "cost_usd": 0
   },
   "last_7d": {
-    "checks": 14,
+    "checks": 15,
     "successful_checks": 11,
-    "success_pct": 78.571,
-    "failure_checks": 3,
+    "success_pct": 73.333,
+    "failure_checks": 4,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 1,
-    "timeout_pct": 7.143,
+    "timeout_checks": 2,
+    "timeout_pct": 13.333,
     "upstream_saturated_checks": 0,
     "status_counts": {
       "up": 11,
       "invalid_response": 1,
       "down": 1,
-      "timeout": 1
+      "timeout": 2
     },
     "error_counts": {
       "incomplete_completion": 1,
       "service_unavailable": 1,
-      "curl_timeout": 1
+      "curl_timeout": 2
     },
     "p50_latency_ms": 4970,
     "p95_latency_ms": 20522,
@@ -106,18 +106,18 @@
     "cost_usd": 4.7196e-06
   },
   "all_time": {
-    "checks": 1317,
+    "checks": 1318,
     "successful_checks": 1054,
-    "success_pct": 80.03,
-    "failure_checks": 263,
+    "success_pct": 79.97,
+    "failure_checks": 264,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 35,
-    "timeout_pct": 2.658,
+    "timeout_checks": 36,
+    "timeout_pct": 2.731,
     "upstream_saturated_checks": 144,
     "status_counts": {
       "down": 190,
-      "timeout": 35,
+      "timeout": 36,
       "up": 1054,
       "invalid_response": 21,
       "auth_error": 15,
@@ -125,7 +125,7 @@
     },
     "error_counts": {
       "upstream_saturated": 144,
-      "curl_timeout": 35,
+      "curl_timeout": 36,
       "service_unavailable": 42,
       "incomplete_completion": 15,
       "unexpected_content": 6,
