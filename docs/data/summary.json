@@ -1,6 +1,6 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2026-12-06T12:48:41.894411Z",
+  "generated_at": "2026-12-06T20:58:47.716878Z",
   "probe_version": 2,
   "statistics_note": "Availability statistics use version 2 probes only.",
   "provider": {
@@ -9,7 +9,7 @@
     "url": "https://api.gonkarouter.io/v1/chat/completions"
   },
   "current": {
-    "ts": "2026-12-06T12:48:11.866335Z",
+    "ts": "2026-12-06T20:58:17.684609Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -30,9 +30,9 @@
     "completion_created": null,
     "system_fingerprint": null,
     "latency_ms": 30002,
-    "dns_ms": 19,
-    "connect_ms": 25,
-    "tls_ms": 37,
+    "dns_ms": 29,
+    "connect_ms": 38,
+    "tls_ms": 54,
     "ttfb_ms": 0,
     "prompt_tokens": null,
     "completion_tokens": null,
@@ -46,77 +46,77 @@
   },
   "last_24h": {
     "checks": 4,
-    "successful_checks": 3,
-    "success_pct": 75.0,
-    "failure_checks": 1,
+    "successful_checks": 2,
+    "success_pct": 50.0,
+    "failure_checks": 2,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 1,
-    "timeout_pct": 25.0,
+    "timeout_checks": 2,
+    "timeout_pct": 50.0,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "up": 3,
-      "timeout": 1
+      "up": 2,
+      "timeout": 2
     },
     "error_counts": {
-      "curl_timeout": 1
+      "curl_timeout": 2
     },
     "p50_latency_ms": 3943,
     "p95_latency_ms": 12657,
     "p99_latency_ms": 12657,
     "p50_ttfb_ms": 3943,
     "p95_ttfb_ms": 12657,
-    "prompt_tokens": 92,
-    "completion_tokens": 522,
-    "reasoning_tokens": 478,
-    "total_tokens": 614,
-    "cost_usd": 1.4122e-06
+    "prompt_tokens": 62,
+    "completion_tokens": 377,
+    "reasoning_tokens": 347,
+    "total_tokens": 439,
+    "cost_usd": 1.0096999999999998e-06
   },
   "last_7d": {
     "checks": 15,
-    "successful_checks": 10,
-    "success_pct": 66.667,
-    "failure_checks": 5,
+    "successful_checks": 9,
+    "success_pct": 60.0,
+    "failure_checks": 6,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 3,
-    "timeout_pct": 20.0,
+    "timeout_checks": 4,
+    "timeout_pct": 26.667,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "up": 10,
+      "up": 9,
       "invalid_response": 1,
       "down": 1,
-      "timeout": 3
+      "timeout": 4
     },
     "error_counts": {
       "incomplete_completion": 1,
       "service_unavailable": 1,
-      "curl_timeout": 3
+      "curl_timeout": 4
     },
     "p50_latency_ms": 4248,
     "p95_latency_ms": 20140,
     "p99_latency_ms": 20140,
     "p50_ttfb_ms": 4248,
     "p95_ttfb_ms": 20140,
-    "prompt_tokens": 335,
-    "completion_tokens": 1649,
-    "reasoning_tokens": 1504,
-    "total_tokens": 1984,
-    "cost_usd": 4.5632e-06
+    "prompt_tokens": 304,
+    "completion_tokens": 1546,
+    "reasoning_tokens": 1416,
+    "total_tokens": 1850,
+    "cost_usd": 4.255e-06
   },
   "all_time": {
-    "checks": 1323,
+    "checks": 1324,
     "successful_checks": 1058,
-    "success_pct": 79.97,
-    "failure_checks": 265,
+    "success_pct": 79.909,
+    "failure_checks": 266,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 37,
-    "timeout_pct": 2.797,
+    "timeout_checks": 38,
+    "timeout_pct": 2.87,
     "upstream_saturated_checks": 144,
     "status_counts": {
       "down": 190,
-      "timeout": 37,
+      "timeout": 38,
       "up": 1058,
       "invalid_response": 21,
       "auth_error": 15,
@@ -124,7 +124,7 @@
     },
     "error_counts": {
       "upstream_saturated": 144,
-      "curl_timeout": 37,
+      "curl_timeout": 38,
       "service_unavailable": 42,
       "incomplete_completion": 15,
       "unexpected_content": 6,
@@ -155,9 +155,9 @@
     }
   },
   "monitoring_cost": {
-    "last_24h_usd": 1.4122e-06,
-    "projected_30d_usd": 4.2366e-05,
-    "last_24h_tokens": 614,
-    "projected_30d_tokens": 18420
+    "last_24h_usd": 1.0096999999999998e-06,
+    "projected_30d_usd": 3.0290999999999995e-05,
+    "last_24h_tokens": 439,
+    "projected_30d_tokens": 13170
   }
 }
