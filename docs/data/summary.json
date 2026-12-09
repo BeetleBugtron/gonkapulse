@@ -1,6 +1,6 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2026-12-09T07:08:37.752609Z",
+  "generated_at": "2026-12-09T22:24:12.185627Z",
   "probe_version": 2,
   "statistics_note": "Availability statistics use version 2 probes only.",
   "provider": {
@@ -9,7 +9,7 @@
     "url": "https://api.gonkarouter.io/v1/chat/completions"
   },
   "current": {
-    "ts": "2026-12-09T07:08:33.187984Z",
+    "ts": "2026-12-09T22:24:03.751199Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -25,20 +25,20 @@
     "error_message": null,
     "curl_exit": 0,
     "fallback": null,
-    "request_id": "8637751f5b5c2844b93d04b82473751e",
-    "completion_id": "devshard-197640-392",
-    "completion_created": 1796800116,
+    "request_id": "1576d9a838875dacb3171e103b508a18",
+    "completion_id": "devshard-197943-8125",
+    "completion_created": 1796855044,
     "system_fingerprint": "vllm-0.30.0-tp2-41d2c8b5",
-    "latency_ms": 4532,
-    "dns_ms": 56,
-    "connect_ms": 64,
-    "tls_ms": 78,
-    "ttfb_ms": 4532,
-    "prompt_tokens": 28,
-    "completion_tokens": 102,
-    "reasoning_tokens": 90,
-    "total_tokens": 130,
-    "cost_usd": 2.9899999999999996e-07,
+    "latency_ms": 8415,
+    "dns_ms": 92,
+    "connect_ms": 131,
+    "tls_ms": 175,
+    "ttfb_ms": 8415,
+    "prompt_tokens": 29,
+    "completion_tokens": 168,
+    "reasoning_tokens": 155,
+    "total_tokens": 197,
+    "cost_usd": 4.5309999999999995e-07,
     "retry_after": null,
     "rate_limit_limit": 200,
     "rate_limit_remaining": 199,
@@ -46,33 +46,31 @@
   },
   "last_24h": {
     "checks": 3,
-    "successful_checks": 1,
-    "success_pct": 33.333,
-    "failure_checks": 2,
+    "successful_checks": 2,
+    "success_pct": 66.667,
+    "failure_checks": 1,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
     "timeout_checks": 1,
     "timeout_pct": 33.333,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "invalid_response": 1,
       "timeout": 1,
-      "up": 1
+      "up": 2
     },
     "error_counts": {
-      "incomplete_completion": 1,
       "curl_timeout": 1
     },
     "p50_latency_ms": 4532,
-    "p95_latency_ms": 4532,
-    "p99_latency_ms": 4532,
+    "p95_latency_ms": 8415,
+    "p99_latency_ms": 8415,
     "p50_ttfb_ms": 4532,
-    "p95_ttfb_ms": 4532,
-    "prompt_tokens": 61,
-    "completion_tokens": 358,
-    "reasoning_tokens": 346,
-    "total_tokens": 419,
-    "cost_usd": 9.637e-07
+    "p95_ttfb_ms": 8415,
+    "prompt_tokens": 57,
+    "completion_tokens": 270,
+    "reasoning_tokens": 245,
+    "total_tokens": 327,
+    "cost_usd": 7.521e-07
   },
   "last_7d": {
     "checks": 17,
@@ -95,31 +93,31 @@
       "curl_timeout": 6,
       "incomplete_completion": 1
     },
-    "p50_latency_ms": 3943,
+    "p50_latency_ms": 4532,
     "p95_latency_ms": 13952,
     "p99_latency_ms": 13952,
-    "p50_ttfb_ms": 3943,
+    "p50_ttfb_ms": 4532,
     "p95_ttfb_ms": 13952,
-    "prompt_tokens": 274,
-    "completion_tokens": 1337,
-    "reasoning_tokens": 1224,
-    "total_tokens": 1611,
-    "cost_usd": 3.7053e-06
+    "prompt_tokens": 272,
+    "completion_tokens": 1358,
+    "reasoning_tokens": 1247,
+    "total_tokens": 1630,
+    "cost_usd": 3.749e-06
   },
   "all_time": {
-    "checks": 1330,
-    "successful_checks": 1060,
-    "success_pct": 79.699,
+    "checks": 1331,
+    "successful_checks": 1061,
+    "success_pct": 79.715,
     "failure_checks": 270,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
     "timeout_checks": 40,
-    "timeout_pct": 3.008,
+    "timeout_pct": 3.005,
     "upstream_saturated_checks": 144,
     "status_counts": {
       "down": 191,
       "timeout": 40,
-      "up": 1060,
+      "up": 1061,
       "invalid_response": 22,
       "auth_error": 15,
       "degraded": 2
@@ -137,11 +135,11 @@
     "p99_latency_ms": 25154,
     "p50_ttfb_ms": 5697,
     "p95_ttfb_ms": 16507,
-    "prompt_tokens": 32967,
-    "completion_tokens": 140786,
-    "reasoning_tokens": 33840,
-    "total_tokens": 173753,
-    "cost_usd": 0.0003996319
+    "prompt_tokens": 32996,
+    "completion_tokens": 140954,
+    "reasoning_tokens": 33995,
+    "total_tokens": 173950,
+    "cost_usd": 0.000400085
   },
   "legacy_checks": 103,
   "pricing": {
@@ -157,9 +155,9 @@
     }
   },
   "monitoring_cost": {
-    "last_24h_usd": 9.637e-07,
-    "projected_30d_usd": 2.8910999999999998e-05,
-    "last_24h_tokens": 419,
-    "projected_30d_tokens": 12570
+    "last_24h_usd": 7.521e-07,
+    "projected_30d_usd": 2.2563e-05,
+    "last_24h_tokens": 327,
+    "projected_30d_tokens": 9810
   }
 }
