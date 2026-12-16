@@ -1,8 +1,8 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2026-12-15T22:00:21.118804Z",
+  "generated_at": "2026-12-16T09:46:10.221561Z",
   "provider": {
-    "ts": "2026-12-15T21:59:51.086153Z",
+    "ts": "2026-12-16T09:45:40.169028Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -23,9 +23,9 @@
     "completion_created": null,
     "system_fingerprint": null,
     "latency_ms": 30002,
-    "dns_ms": 48,
-    "connect_ms": 53,
-    "tls_ms": 65,
+    "dns_ms": 26,
+    "connect_ms": 32,
+    "tls_ms": 45,
     "ttfb_ms": 0,
     "prompt_tokens": null,
     "completion_tokens": null,
