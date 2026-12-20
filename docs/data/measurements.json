@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:19:02.485301Z",
+  "generated_at": "2026-12-20T21:46:31.906949Z",
   "measurements": [
     {
       "ts": "2026-10-05T12:04:04.106733Z",
@@ -51591,6 +51591,42 @@
       "rate_limit_limit": null,
       "rate_limit_remaining": null,
       "rate_limit_reset": null
+    },
+    {
+      "ts": "2026-12-20T21:46:27.802285Z",
+      "provider": "gonkarouter",
+      "name": "Gonka Router",
+      "requested_model": "zai-org/GLM-5.3-Flash",
+      "probe_version": 2,
+      "fallback_disabled": true,
+      "status": "up",
+      "http": 200,
+      "actual_model": "zai-org/GLM-5.3-Flash",
+      "model_verified": true,
+      "validation_error": null,
+      "error_code": null,
+      "error_type": null,
+      "error_message": null,
+      "curl_exit": 0,
+      "fallback": null,
+      "request_id": "0eb1dbca709b06d14866ff0539f52323",
+      "completion_id": "devshard-205768-2618",
+      "completion_created": 1797803188,
+      "system_fingerprint": "vllm-0.30.0-tp2-d4f94dd1",
+      "latency_ms": 3745,
+      "dns_ms": 87,
+      "connect_ms": 93,
+      "tls_ms": 106,
+      "ttfb_ms": 3745,
+      "prompt_tokens": 32,
+      "completion_tokens": 151,
+      "reasoning_tokens": 135,
+      "total_tokens": 183,
+      "cost_usd": 4.209e-07,
+      "retry_after": null,
+      "rate_limit_limit": 200,
+      "rate_limit_remaining": 199,
+      "rate_limit_reset": "60s"
     }
   ]
 }
