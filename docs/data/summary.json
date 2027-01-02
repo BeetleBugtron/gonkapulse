@@ -1,6 +1,6 @@
 {
   "project": "GonkaPulse",
-  "generated_at": "2027-01-01T18:29:20.081814Z",
+  "generated_at": "2027-01-02T00:00:17.529104Z",
   "probe_version": 2,
   "statistics_note": "Availability statistics use version 2 probes only.",
   "provider": {
@@ -9,7 +9,7 @@
     "url": "https://api.gonkarouter.io/v1/chat/completions"
   },
   "current": {
-    "ts": "2027-01-01T18:28:50.056293Z",
+    "ts": "2027-01-01T23:59:47.496558Z",
     "provider": "gonkarouter",
     "name": "Gonka Router",
     "requested_model": "zai-org/GLM-5.3-Flash",
@@ -30,9 +30,9 @@
     "completion_created": null,
     "system_fingerprint": null,
     "latency_ms": 30003,
-    "dns_ms": 39,
-    "connect_ms": 46,
-    "tls_ms": 58,
+    "dns_ms": 49,
+    "connect_ms": 55,
+    "tls_ms": 66,
     "ttfb_ms": 0,
     "prompt_tokens": null,
     "completion_tokens": null,
@@ -55,8 +55,8 @@
     "timeout_pct": 75.0,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "timeout": 3,
-      "up": 1
+      "up": 1,
+      "timeout": 3
     },
     "error_counts": {
       "curl_timeout": 3
@@ -83,8 +83,8 @@
     "timeout_pct": 46.429,
     "upstream_saturated_checks": 0,
     "status_counts": {
-      "timeout": 13,
       "up": 14,
+      "timeout": 13,
       "down": 1
     },
     "error_counts": {
@@ -103,18 +103,18 @@
     "cost_usd": 5.2854e-06
   },
   "all_time": {
-    "checks": 1410,
+    "checks": 1411,
     "successful_checks": 1103,
-    "success_pct": 78.227,
-    "failure_checks": 307,
+    "success_pct": 78.172,
+    "failure_checks": 308,
     "rate_limited_checks": 0,
     "rate_limited_pct": 0.0,
-    "timeout_checks": 70,
-    "timeout_pct": 4.965,
+    "timeout_checks": 71,
+    "timeout_pct": 5.032,
     "upstream_saturated_checks": 144,
     "status_counts": {
       "down": 192,
-      "timeout": 70,
+      "timeout": 71,
       "up": 1103,
       "invalid_response": 28,
       "auth_error": 15,
@@ -122,7 +122,7 @@
     },
     "error_counts": {
       "upstream_saturated": 144,
-      "curl_timeout": 70,
+      "curl_timeout": 71,
       "service_unavailable": 44,
       "incomplete_completion": 17,
       "unexpected_content": 11,
